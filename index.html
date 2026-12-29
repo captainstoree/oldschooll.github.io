@@ -1,51 +1,93 @@
 <!DOCTYPE html>
-<html><head>
-<title>PS4 Exploit Host by GamerHack</title>
-<link rel="stylesheet" href="style.css">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050608">
+<title>OLDSCHOOL</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0}
+body{
+  min-height:100vh;
+  min-height:100dvh;
+  overflow:hidden;
+  background:#050608 url("img.jpg") center center/cover no-repeat fixed;
+  color:#fff;
+  font-family:Arial,Helvetica,sans-serif;
+  position:relative;
+}
+body::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,rgba(0,0,0,.26),rgba(0,0,0,.12) 48%,rgba(0,0,0,.48)),
+             linear-gradient(0deg,rgba(0,0,0,.35),transparent 35%,rgba(0,0,0,.2));
+  pointer-events:none;
+}
+.brand{
+  position:absolute;
+  inset:0;
+  display:grid;
+  place-items:center;
+  padding:24px;
+}
+h1{
+  margin:0;
+  color:#f5f5f5;
+  font-size:clamp(3.2rem,12vw,8.8rem);
+  line-height:1;
+  letter-spacing:.16em;
+  font-weight:900;
+  text-align:center;
+  text-indent:.16em;
+  text-shadow:0 5px 35px rgba(0,0,0,.75),0 0 28px rgba(255,255,255,.08);
+}
+.status{
+  position:absolute;
+  top:clamp(18px,4vw,38px);
+  right:clamp(18px,4vw,42px);
+  display:flex;
+  align-items:center;
+  gap:11px;
+  padding:12px 16px;
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;
+  background:rgba(5,7,10,.48);
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+  color:#f2f4f6;
+  font-size:clamp(10px,1.5vw,13px);
+  font-weight:700;
+  letter-spacing:.16em;
+  white-space:nowrap;
+  box-shadow:0 8px 30px rgba(0,0,0,.22);
+}
+.status-dot{
+  width:8px;height:8px;border-radius:50%;
+  background:#42e889;
+  box-shadow:0 0 9px #42e889,0 0 18px rgba(66,232,137,.65);
+  flex:0 0 auto;
+}
+@media(max-width:520px){
+  body{background-position:43% center}
+  .status{top:18px;right:18px;padding:10px 13px;letter-spacing:.12em}
+  h1{letter-spacing:.1em;text-indent:.1em}
+}
+@media(prefers-reduced-motion:no-preference){
+  .status-dot{animation:pulse 2s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
+}
+</style>
 </head>
 <body>
-<script>
-var histlength=history.length;history.go(-histlength 2);
-</script>
-<h1 id=msgs>PS4 Exploit Host by GamerHack</h1>
-<hr>
-<br>
-<div id=menu>
-<h1 style="font-size: 18px;color: yellow;">Select Your Firmware</h1>
-<button class="btn btn-multi" onmouseover="msgs.innerHTML='PS4 GoldHEN Host for 5.05 and 7.00 to 14.02 FW - (Auto Exploit Selection)'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'" onclick="location.replace('g2all/index.html')"> GoldHEN Multi FW </button>
-<button class="btn" onmouseover="msgs.innerHTML='PS4 5.05 FW Host v2.5'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'" onclick="location.replace('505/index.html')"> 5.05 FW v2.5 </button>
-<a href="672goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 6.72 FW GoldHEN Host'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'"> 6.72 FW GoldHEN </button></a>
-<a href="672/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 6.72 FW Host v3.0'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'"> 6.72 FW v3.0 </button></a>
-<br>
-<a href="900goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 9.00 FW GoldHEN Host - (FontFaceSet Webkit)'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'"> 9.00 FW GoldHEN </button></a>
-<a href="900v3/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 9.00 FW Host v3.0 - (FontFaceSet Webkit)'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'"> 9.00 FW v3.0 </button></a>
-<br>
-<button class="btn" onmouseover="msgs.innerHTML='Restore a Host to User&#8217;s Guide without using DNS'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'" onclick="location.replace('restore/index.html')"> Restore Host </button>
-<br>
-<button class="btn btn-onln" onmouseover="msgs.innerHTML='If you like my work you can support me with a donation.'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'" onclick="donations()" style="margin-top: 137px;margin-bottom: 77px;width: 468px;"> For Donations (Only in Cryptocurrencies) </button>
-<h1 style="margin-top: 78px;">Designed by:<a href="https://twitter.com/GamerHack93" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@GamerHack93</a>A special thanks to all the devs on the scene.</h1>
-</div>
-<div id=crypto>
-<h1 style="font-size: 18px;color: yellow;">Donate with Bitcoin (BTC):</h1>
-<img src="btc.jpg" width="150" height="150">
-<br>
-<h1 style="font-size: 18px;">bc1q6cnsykmvem6zgw8wag3ygee0jkhtxj6rkp2nrm</h1>
-<br>
-<h1 style="font-size: 18px;color: yellow;">Donate with Ethereum (ETH):</h1>
-<img src="eth.jpg" width="150" height="150">
-<h1 style="font-size: 18px;">0x7Ae1825ddE196925dB8B7832F436cA0eAeaF932c</h1>
-<button class="btn" onclick="load_menu()"> Return </button>
-</div>
-<script>
-function donations(){
-document.getElementById("crypto").style.display = "block";
-document.getElementById("menu").style.display = "none";
-}
-
-function load_menu(){
-document.getElementById("menu").style.display = "block";
-document.getElementById("crypto").style.display = "none";
-}
-</script>
+  <div class="status" aria-label="GoldHEN Status">
+    <span class="status-dot" aria-hidden="true"></span>
+    <span>GoldHEN STATUS</span>
+  </div>
+  <main class="brand">
+    <h1>OLDSCHOOL</h1>
+  </main>
 </body>
 </html>
